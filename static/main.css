@@ -1,0 +1,66 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Page background (SAME AS YOUR CSS) */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+/* Home container */
+.home-container {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 40px 50px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    width: 90%;
+}
+
+/* Heading */
+.home-container h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #ffeb3b;
+}
+
+/* Description text */
+.home-container p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Login button */
+.login-btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.login-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+}
+
+/* Click effect */
+.login-btn:active {
+    transform: scale(0.95);
+}
